@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "author": "",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ntc-temperature-sensor", "id": "temp", "top": -120, "left": -290, "attrs": { "temperature": "22" } },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr", "top": 0, "left": -290, "attrs": { "lux": "500" } },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir", "top": 110, "left": -230, "attrs": { "delayTime": "5" } },
+    { "type": "wokwi-pushbutton", "id": "button", "top": 40, "left": 240, "attrs": { "color": "green", "label": "LIGHT SWITCH" } },
+    { "type": "wokwi-led", "id": "led", "top": -90, "left": 250, "attrs": { "color": "yellow", "label": "ROOM LIGHT" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -20, "left": 160, "attrs": { "value": "220" } },
+    { "type": "wokwi-servo", "id": "door", "top": 150, "left": 230, "attrs": { "hornColor": "red" } }
+  ],
+  "connections": [
+    ["esp:TX", "$serialMonitor:RX", "", []],
+    ["esp:RX", "$serialMonitor:TX", "", []],
+    ["temp:VCC", "esp:3V3", "red", []],
+    ["temp:GND", "esp:GND.1", "black", []],
+    ["temp:OUT", "esp:34", "green", []],
+    ["ldr:VCC", "esp:3V3", "red", []],
+    ["ldr:GND", "esp:GND.1", "black", []],
+    ["ldr:AO", "esp:35", "orange", []],
+    ["pir:VCC", "esp:5V", "red", []],
+    ["pir:GND", "esp:GND.1", "black", []],
+    ["pir:OUT", "esp:27", "purple", []],
+    ["button:1.l", "esp:26", "blue", []],
+    ["button:2.l", "esp:GND.2", "black", []],
+    ["esp:25", "r1:1", "gold", []],
+    ["r1:2", "led:A", "gold", []],
+    ["led:C", "esp:GND.2", "black", []],
+    ["door:PWM", "esp:13", "white", []],
+    ["door:V+", "esp:5V", "red", []],
+    ["door:GND", "esp:GND.3", "black", []]
+  ],
+  "dependencies": {}
+}

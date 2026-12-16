@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Room</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header>
+    <h1>Room</h1>
+    <p id="connection" class="connection" role="status"></p>
+  </header>
+
+  <main>
+    <div id="intrusion" class="intrusion" role="alert"></div>
+    <p id="message" class="message" role="status"></p>
+
+    <section id="cards" class="cards" aria-label="Room state">
+      <article class="card">
+        <h2>Temperature</h2>
+        <p id="temperature" class="value"></p>
+      </article>
+      <article class="card">
+        <h2>Presence</h2>
+        <p id="occupied" class="value"></p>
+      </article>
+      <article class="card">
+        <h2>Light</h2>
+        <p id="light" class="value"></p>
+        <button id="light-button" type="button"></button>
+      </article>
+      <article class="card">
+        <h2>Door</h2>
+        <p id="door" class="value"></p>
+        <button id="door-button" type="button"></button>
+      </article>
+      <article class="card">
+        <h2>Alarm</h2>
+        <p id="alarm" class="value"></p>
+        <button id="alarm-button" type="button"></button>
+      </article>
+    </section>
+
+    <section class="history" aria-labelledby="history-title">
+      <div class="history-head">
+        <h2 id="history-title">Temperature history (°C)</h2>
+        <div id="ranges" class="ranges" role="group" aria-label="Time interval"></div>
+      </div>
+      <div id="chart" class="chart"></div>
+      <details id="table">
+        <summary>Show as table</summary>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th scope="col">Time</th><th scope="col">Temperature</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <script type="module" src="/src/app.ts"></script>
+</body>
+</html>

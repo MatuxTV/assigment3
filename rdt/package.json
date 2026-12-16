@@ -1,0 +1,23 @@
+{
+  "name": "room-digital-twin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "broker": "mosquitto -c mosquitto.conf",
+    "start": "node src/main.ts",
+    "sim": "node sim/room.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "mqtt": "^5.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

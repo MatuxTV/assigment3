@@ -1,0 +1,16 @@
+# Runs in the simulator:  wokwi-cli . --scenario test/wokwi.test.yaml
+name: Room light
+version: 1
+steps:
+  - wait-serial: "[control] light=off door=locked occupied=no"
+  - delay: 1000ms
+  - expect-pin: { part-id: esp, name: "25", value: 0 }
+  # the switch turns the light on
+  - set-control: { part-id: button, name: pressed, value: 1 }
+  - delay: 200ms
+  - set-control: { part-id: button, name: pressed, value: 0 }
+  - wait-serial: "[control] light=on"
+  - expect-pin: { part-id: esp, name: "25", value: 1 }
+  # nobody inside: off again after T1
+  - wait-serial: "[control] light=off"
+  - expect-pin: { part-id: esp, name: "25", value: 0 }

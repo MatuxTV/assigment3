@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="860" height="470" fill="#fff"/>
+<rect x="350" y="30" width="160" height="400" rx="8" fill="#e3ecf8" stroke="#555"/>
+<text x="430" y="150" text-anchor="middle" fill="#191919" font-size="18" font-weight='bold'>ESP32</text>
+<text x="430" y="171" text-anchor="middle" fill="#191919" font-size="13">DevKit C</text>
+<rect x="30" y="38" width="190" height="84" rx="8" fill="#f4f6f9" stroke="#555"/>
+<text x="125" y="62" text-anchor="middle" fill="#191919" font-size="13" font-weight='bold'>Temperature sensor</text>
+<text x="125" y="80" text-anchor="middle" fill="#191919" font-size="13">NTC (LM35/TMP36)</text>
+<text x="125" y="104" text-anchor="middle" fill="#666" font-size="12">VCC 3V3 · GND</text>
+<path d="M220 80H350" stroke="#008a17" stroke-width="2.5" fill="none"/>
+<text x="228" y="73" text-anchor="start" fill="#666" font-size="12">OUT</text>
+<text x="358" y="85" text-anchor="start" fill="#191919" font-size="13" font-weight='bold'>GPIO 34</text>
+<rect x="30" y="188" width="190" height="84" rx="8" fill="#f4f6f9" stroke="#555"/>
+<text x="125" y="212" text-anchor="middle" fill="#191919" font-size="13" font-weight='bold'>Light detector</text>
+<text x="125" y="230" text-anchor="middle" fill="#191919" font-size="13">photoresistor + 10 kΩ</text>
+<text x="125" y="254" text-anchor="middle" fill="#666" font-size="12">VCC 3V3 · GND</text>
+<path d="M220 230H350" stroke="#d9822b" stroke-width="2.5" fill="none"/>
+<text x="228" y="223" text-anchor="start" fill="#666" font-size="12">AO</text>
+<text x="358" y="235" text-anchor="start" fill="#191919" font-size="13" font-weight='bold'>GPIO 35</text>
+<rect x="30" y="338" width="190" height="84" rx="8" fill="#f4f6f9" stroke="#555"/>
+<text x="125" y="362" text-anchor="middle" fill="#191919" font-size="13" font-weight='bold'>Presence detector</text>
+<text x="125" y="380" text-anchor="middle" fill="#191919" font-size="13">PIR</text>
+<text x="125" y="404" text-anchor="middle" fill="#666" font-size="12">VCC 5V · GND</text>
+<path d="M220 380H350" stroke="#6a4ce2" stroke-width="2.5" fill="none"/>
+<text x="228" y="373" text-anchor="start" fill="#666" font-size="12">OUT</text>
+<text x="358" y="385" text-anchor="start" fill="#191919" font-size="13" font-weight='bold'>GPIO 27</text>
+<rect x="640" y="38" width="190" height="84" rx="8" fill="#f4f6f9" stroke="#555"/>
+<text x="735" y="62" text-anchor="middle" fill="#191919" font-size="13" font-weight='bold'>Room light</text>
+<text x="735" y="80" text-anchor="middle" fill="#191919" font-size="13">LED (yellow)</text>
+<text x="735" y="104" text-anchor="middle" fill="#666" font-size="12">cathode to GND</text>
+<path d="M510 80H640" stroke="#b58900" stroke-width="2.5" fill="none"/>
+<text x="632" y="73" text-anchor="end" fill="#666" font-size="12">A</text>
+<text x="502" y="85" text-anchor="end" fill="#191919" font-size="13" font-weight='bold'>GPIO 25</text>
+<rect x="640" y="188" width="190" height="84" rx="8" fill="#f4f6f9" stroke="#555"/>
+<text x="735" y="212" text-anchor="middle" fill="#191919" font-size="13" font-weight='bold'>Light switch</text>
+<text x="735" y="230" text-anchor="middle" fill="#191919" font-size="13">push button, pull-up</text>
+<text x="735" y="254" text-anchor="middle" fill="#666" font-size="12">other side to GND</text>
+<path d="M510 230H640" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<text x="632" y="223" text-anchor="end" fill="#666" font-size="12">1</text>
+<text x="502" y="235" text-anchor="end" fill="#191919" font-size="13" font-weight='bold'>GPIO 26</text>
+<rect x="640" y="338" width="190" height="84" rx="8" fill="#f4f6f9" stroke="#555"/>
+<text x="735" y="362" text-anchor="middle" fill="#191919" font-size="13" font-weight='bold'>Door lock</text>
+<text x="735" y="380" text-anchor="middle" fill="#191919" font-size="13">servo motor</text>
+<text x="735" y="404" text-anchor="middle" fill="#666" font-size="12">V+ 5V · GND</text>
+<path d="M510 380H640" stroke="#777" stroke-width="2.5" fill="none"/>
+<text x="632" y="373" text-anchor="end" fill="#666" font-size="12">PWM</text>
+<text x="502" y="385" text-anchor="end" fill="#191919" font-size="13" font-weight='bold'>GPIO 13</text>
+<rect x="545" y="72" width="52" height="16" fill="#fff" stroke="#b58900" stroke-width="2"/>
+<text x="571" y="64" text-anchor="middle" fill="#191919" font-size="12">220 Ω</text>
+<text x="430" y="456" text-anchor="middle" fill="#666" font-size="12">All grounds are connected together.</text>
+</svg>
